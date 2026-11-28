@@ -4,6 +4,8 @@
 
 I build practical web applications and explore helpful AI agents and cloud data tools. I enjoy turning ideas into approachable, useful digital experiences.
 
+![Original pixel-art illustration of a developer at a computer](./pixel-art.svg)
+
 [![Portfolio](https://img.shields.io/badge/Explore-Portfolio-0b7285?style=for-the-badge)](https://rgowtham114.github.io)
 [![GitHub](https://img.shields.io/badge/Visit-GitHub-24292f?style=for-the-badge&logo=github)](https://github.com/rgowtham114)
 
