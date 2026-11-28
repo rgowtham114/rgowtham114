@@ -13,6 +13,19 @@ I build practical web applications and explore helpful AI agents and cloud data 
 
 ![React](https://img.shields.io/badge/React-20232a?style=for-the-badge&logo=react&logoColor=61DAFB) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white) ![Express](https://img.shields.io/badge/Express-111111?style=for-the-badge&logo=express&logoColor=white) ![Gemini](https://img.shields.io/badge/Gemini-4285F4?style=for-the-badge&logo=googlegemini&logoColor=white) ![Google Cloud](https://img.shields.io/badge/Google%20Cloud-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white)
 
+### Codeforces
+
+I practice competitive programming as [@gowthamravula2025](https://codeforces.com/profile/gowthamravula2025).
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/rgowtham114/cf-stats/main/output/light_card.svg" alt="Codeforces statistics for gowthamravula2025" />
+</p>
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/rgowtham114/cf-stats/main/output/max_rating.svg" alt="Maximum Codeforces rating" />
+  <img src="https://raw.githubusercontent.com/rgowtham114/cf-stats/main/output/rating.svg" alt="Current Codeforces rating" />
+</p>
+
 ### Currently exploring
 
 ```text
