@@ -6,23 +6,10 @@ I build practical web applications and explore helpful AI agents and cloud data 
 
 ![Original pixel-art illustration of a developer at a computer](./pixel-art.svg)
 
-[![Portfolio](https://img.shields.io/badge/Explore-Portfolio-0b7285?style=for-the-badge)](https://rgowtham114.github.io)
-[![GitHub](https://img.shields.io/badge/Visit-GitHub-24292f?style=for-the-badge&logo=github)](https://github.com/rgowtham114)
-
 ### Tools in my workspace
 
 ![React](https://img.shields.io/badge/React-20232a?style=for-the-badge&logo=react&logoColor=61DAFB) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white) ![Express](https://img.shields.io/badge/Express-111111?style=for-the-badge&logo=express&logoColor=white) ![Gemini](https://img.shields.io/badge/Gemini-4285F4?style=for-the-badge&logo=googlegemini&logoColor=white) ![Google Cloud](https://img.shields.io/badge/Google%20Cloud-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white)
 
-### Currently exploring
-
-```text
-AI agents + cloud data
-```
-
 ### GitHub Metrics
 
 ![GitHub activity and language metrics](./metrics.svg)
-
----
-
-*Thanks for stopping by — feel free to explore my projects!*
